@@ -1,0 +1,5 @@
+﻿Mô hình,Train acc (CV),CV acc,Test acc,Precision,Recall,F1
+Logistic Regression (cơ sở),0.7635,0.7469,0.7304,0.77,0.7064,0.7368
+KNN,0.7586,0.7396,0.7451,0.7664,0.7523,0.7593
+Decision Tree,0.7825,0.7273,0.7353,0.8235,0.6422,0.7216
+Random Forest,1.0,0.7653,0.7451,0.8,0.6972,0.7451
